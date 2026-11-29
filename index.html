@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SportShop : ballons, raquettes, équipements et accessoires sportifs classés par discipline.">
+  <title>SportShop - Équipements sportifs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="conteneur entete">
+      <a href="index.html" class="logo">Sport<span>Shop</span></a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" class="actif">Accueil</a></li>
+          <li><a href="produits.html">Produits</a></li>
+          <li><a href="panier.html">Panier (<span id="compteur">0</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="conteneur">
+        <h1>Du terrain à la piscine, tout ton équipement au même endroit.</h1>
+        <p>Ballons, raquettes, chaussures et accessoires pour six disciplines. Livraison à domicile ou retrait en magasin.</p>
+        <a class="btn" href="produits.html">Voir tous les produits</a>
+      </div>
+    </section>
+
+    <section class="conteneur page">
+      <h2>Choisis ta discipline</h2>
+      <div class="categories">
+        <a class="categorie cat-football" href="produits.html?cat=Football">⚽ Football</a>
+        <a class="categorie cat-basketball" href="produits.html?cat=Basketball">🏀 Basketball</a>
+        <a class="categorie cat-tennis" href="produits.html?cat=Tennis">🎾 Tennis</a>
+        <a class="categorie cat-natation" href="produits.html?cat=Natation">🏊 Natation</a>
+        <a class="categorie cat-running" href="produits.html?cat=Running">👟 Running</a>
+        <a class="categorie cat-fitness" href="produits.html?cat=Fitness">🏋️ Fitness</a>
+      </div>
+    </section>
+
+    <section class="conteneur page">
+      <h2>Produits mis en avant</h2>
+      <div class="grille" id="liste-vedettes"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="conteneur">
+      <p>SportShop — projet scolaire L1TI3, réalisé par Adem Hajji.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
