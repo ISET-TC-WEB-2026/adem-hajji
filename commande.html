@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Finalise ta commande SportShop.">
+  <title>Commande - SportShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="conteneur entete">
+      <a href="index.html" class="logo">Sport<span>Shop</span></a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Produits</a></li>
+          <li><a href="panier.html" class="actif">Panier (<span id="compteur">0</span>)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur page">
+    <h1>Finaliser la commande</h1>
+
+    <p id="commande-vide" hidden>Ton panier est vide. <a href="produits.html">Choisis d'abord des produits</a>.</p>
+
+    <div class="deux-colonnes" id="zone-commande">
+
+      <form id="formulaire" class="formulaire" novalidate>
+
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" autocomplete="family-name">
+          <p class="erreur" id="erreur-nom"></p>
+        </div>
+
+        <div class="champ">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" autocomplete="given-name">
+          <p class="erreur" id="erreur-prenom"></p>
+        </div>
+
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" autocomplete="email">
+          <p class="erreur" id="erreur-email"></p>
+        </div>
+
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" placeholder="8 chiffres" autocomplete="tel">
+          <p class="erreur" id="erreur-telephone"></p>
+        </div>
+
+        <div class="champ pleine">
+          <label for="adresse">Adresse de livraison</label>
+          <input type="text" id="adresse" autocomplete="street-address">
+          <p class="erreur" id="erreur-adresse"></p>
+        </div>
+
+        <div class="champ pleine">
+          <label for="livraison-mode">Mode de livraison</label>
+          <select id="livraison-mode">
+            <option value="domicile">Livraison à domicile (7 DT)</option>
+            <option value="magasin">Retrait en magasin (gratuit)</option>
+          </select>
+        </div>
+
+        <fieldset class="champ pleine">
+          <legend>Mode de paiement (fictif)</legend>
+          <label class="radio"><input type="radio" name="paiement" value="livraison"> Paiement à la livraison</label>
+          <label class="radio"><input type="radio" name="paiement" value="carte"> Carte bancaire (simulation)</label>
+          <p class="erreur" id="erreur-paiement"></p>
+        </fieldset>
+
+        <div class="pleine">
+          <button type="submit" class="btn">Confirmer la commande</button>
+        </div>
+      </form>
+
+      <aside class="recap" id="recap">
+        <h2>Ton récapitulatif</h2>
+        <ul id="recap-liste"></ul>
+        <p>Sous-total <span id="r-sous-total"></span></p>
+        <p>Livraison <span id="r-livraison"></span></p>
+        <p class="total">Total <span id="r-total"></span></p>
+      </aside>
+    </div>
+
+    <div id="confirmation" class="confirmation" hidden>
+      <h2>Merci <span id="conf-prenom"></span> !</h2>
+      <p>Ta commande n° <strong id="conf-numero"></strong> est bien enregistrée.</p>
+      <p>Total à payer : <strong id="conf-total"></strong></p>
+      <p class="petit">Ceci est un site de test : aucune vraie commande n'a été passée.</p>
+      <a class="btn" href="index.html">Retour à l'accueil</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="conteneur">
+      <p>SportShop — projet scolaire L1TI3, réalisé par Adem Hajji.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
